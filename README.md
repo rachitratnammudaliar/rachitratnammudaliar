@@ -1,13 +1,23 @@
 # Rachit Ratnam Mudaliar
 
-**Software Systems student and app developer · Kauno Kolegija, Kaunas, Lithuania**
+**Software developer · Bug tester · AI model evaluator**  
+Freelance since 2024 · Software Systems student at Kauno Kolegija, Kaunas, Lithuania
 
-I build offline, privacy-first apps for Android and iPhone, and I'm interested in how software systems work beneath the surface: how they're designed, how they behave, and why they fail. Every app I publish runs fully on your phone, with no account, no ads and no internet permission.
+### 💼 What I can do for you
 
-[![Website](https://img.shields.io/badge/Website-rachitratnammudaliar.github.io-24292F?style=flat-square)](https://rachitratnammudaliar.github.io)
+- **Websites and web apps:** fast, secure sites from design to launch, with hosting and backups
+- **Android and iPhone apps:** native apps that are private and work offline
+- **Software testing:** bug reports with clear steps to reproduce, including security checks
+- **AI model evaluation:** rating model answers and refining prompts for accurate results
+- **Hosting, cloud and releases:** servers, domains, automated builds and releases
+
+Open to part-time, remote work, freelance projects and internships. [Tell me about your project.](mailto:rachit.work@protonmail.com)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-rachitmudaliar.dev-24292F?style=flat-square)](https://rachitmudaliar.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rachit_Ratnam_Mudaliar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rachitratnammudaliar)
-[![Blog](https://img.shields.io/badge/Blog-Tech_Hub-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://rachitratnammudaliar.blogspot.com/)
 [![Email](https://img.shields.io/badge/Email-rachit.work%40protonmail.com-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:rachit.work@protonmail.com)
+[![Articles](https://img.shields.io/badge/Articles-articles.rachitmudaliar.dev-8F1D16?style=flat-square)](https://articles.rachitmudaliar.dev)
+[![Blog](https://img.shields.io/badge/Blog-Tech_Hub-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://rachitratnammudaliar.blogspot.com/)
 
 ---
 
@@ -19,13 +29,13 @@ I build offline, privacy-first apps for Android and iPhone, and I'm interested i
 | **[Kitchtally](https://rachitratnammudaliar.github.io/Kitchtally/)** | Pantry and grocery tracker: % left, meals left, a shopping list grouped by shop | Kotlin, Room, SwiftUI |
 | **[Target](https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/)** | Habit and goal tracker: daily targets, streaks, heatmaps, and Samsung Health ticking fitness targets | Kotlin, Health Connect, Swift Charts |
 
-All three are free for **Android and iPhone**, open source, tested automatically on every change and released with GitHub Actions. Downloads are on each repository's Releases page.
+All three are free and open source, with no account, no ads and no internet permission. Android builds come first; iPhone builds are also on each repository's Releases page and are installed by sideloading. Every change is tested automatically and released with GitHub Actions.
 
-### 🚧 In development: Cohort Hub
+### 🧑‍🎓 Cohort Hub
 
-**PSe-6 Academic Information Integration and Cohort Hub** · University academic project · launching **December 2026**
+**PSe-6 Academic Information Integration and Cohort Hub** · University academic project · [cohorthub.rachitmudaliar.dev](https://cohorthub.rachitmudaliar.dev)
 
-One place for a student's whole week. Cohort Hub brings **Moodle**, the **class calendar**, the **student portal** and **Gmail** together, so deadlines, timetable changes, grades and messages for my group, PSe-6 at Kauno Kolegija, are on one screen instead of four. It's my Software Systems Engineering project, built from requirements to a working, secure web app.
+One place for a student's whole week. Cohort Hub brings **Moodle**, the **class calendar**, the **student portal** and **Gmail** together, so deadlines, timetable changes and messages for my group, PSe-6 at Kauno Kolegija, are on one screen instead of four. It's my Software Systems Engineering project, built from requirements to a working, secure web app.
 
 ### 📸 As seen in
 
@@ -58,4 +68,4 @@ I grew up in Birsinghpur Pali, Madhya Pradesh, India, and completed my schooling
 
 ### 🤝 Open to
 
-Internships, developer roles, student projects and collaboration. The best way to reach me is [email](mailto:rachit.work@protonmail.com).
+Part-time and remote work, freelance projects, internships and collaboration. The best way to reach me is [email](mailto:rachit.work@protonmail.com), or message me on [LinkedIn](https://www.linkedin.com/in/rachitratnammudaliar).
