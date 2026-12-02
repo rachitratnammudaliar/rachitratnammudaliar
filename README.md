@@ -1,7 +1,7 @@
 # Rachit Ratnam Mudaliar
 
 **Software developer · Bug tester · AI model evaluator**  
-Freelance since 2024 · Software Systems student at Kauno Kolegija, Kaunas, Lithuania
+Freelance since 2024 · Building and publishing Android apps · Software Systems student at Kauno Kolegija, Kaunas, Lithuania
 
 ### 💼 What I can do for you
 
@@ -10,10 +10,12 @@ Freelance since 2024 · Software Systems student at Kauno Kolegija, Kaunas, Lith
 - **Software testing:** bug reports with clear steps to reproduce, including security checks
 - **AI model evaluation:** rating model answers and refining prompts for accurate results
 - **Hosting, cloud and releases:** servers, domains, automated builds and releases
+- **Security review:** a practical check of logins, input handling and backups before launch
 
-Open to part-time, remote work, freelance projects and internships. [Tell me about your project.](mailto:rachit.work@protonmail.com)
+Open to part-time, remote work, freelance projects and internships. Scope, price and timeline are agreed in writing before work starts. [How hiring me works](https://rachitmudaliar.dev/hire/) or [tell me about your project](mailto:rachit.work@protonmail.com).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rachitmudaliar.dev-24292F?style=flat-square)](https://rachitmudaliar.dev)
+[![Hire me](https://img.shields.io/badge/Hire_me-how_it_works-2EA043?style=flat-square)](https://rachitmudaliar.dev/hire/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rachit_Ratnam_Mudaliar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rachitratnammudaliar)
 [![Email](https://img.shields.io/badge/Email-rachit.work%40protonmail.com-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:rachit.work@protonmail.com)
 [![Articles](https://img.shields.io/badge/Articles-articles.rachitmudaliar.dev-8F1D16?style=flat-square)](https://articles.rachitmudaliar.dev)
@@ -33,7 +35,7 @@ All three are free and open source, with no account, no ads and no internet perm
 
 ### 🧑‍🎓 Cohort Hub
 
-**PSe-6 Academic Information Integration and Cohort Hub** · University academic project · [cohorthub.rachitmudaliar.dev](https://cohorthub.rachitmudaliar.dev)
+**PSe-6 Academic Information Integration and Cohort Hub** · Live web app, hosted on my own server · University project · [cohorthub.rachitmudaliar.dev](https://cohorthub.rachitmudaliar.dev)
 
 One place for a student's whole week. Cohort Hub brings **Moodle**, the **class calendar**, the **student portal** and **Gmail** together, so deadlines, timetable changes and messages for my group, PSe-6 at Kauno Kolegija, are on one screen instead of four. It's my Software Systems Engineering project, built from requirements to a working, secure web app.
 
@@ -50,17 +52,20 @@ Coursework: Algorithms and Data Structures (C#), Programming (Java), Data Manage
 
 ### 🛠️ Skills
 
-- **Languages:** Kotlin, Swift, C#, Java, JavaScript, SQL
-- **Apps:** Android (Jetpack Compose, Room, Health Connect), iOS (SwiftUI, Swift Charts)
-- **Web:** HTML, CSS, secure static sites
-- **Tools:** Git, GitHub Actions (CI, automated releases, emulator screenshots), GitHub Pages
+- **Web and hosting:** HTML, CSS, JavaScript, secure static sites, GitHub Pages, domains and DNS, Cloudflare, Oracle Cloud server setup
+- **Apps:** Android (Kotlin, Jetpack Compose, Room, Health Connect, home screen widgets), iOS (Swift, SwiftUI, Swift Charts)
+- **Testing and security:** manual and exploratory testing, bug reports with steps to reproduce, basic security review
+- **AI work:** model output evaluation, prompt writing and refinement
+- **Automation:** Git, GitHub Actions (CI, automated releases, emulator screenshots)
+- **Coursework languages:** C#, Java, SQL
+- **Languages spoken:** English (C1, IELTS 7.0), Hindi (native), learning Lithuanian
 
 ### 🔭 Areas of focus
 
 - **Software systems engineering:** requirements, system design and secure applications
 - **Privacy by design:** apps that work offline and keep data on the device
-- **Reverse engineering and diagnostics:** understanding system behaviour and tracing faults to their cause
-- **Applied AI:** generative AI and prompt engineering
+- **Quality:** testing and tracing faults to their cause
+- **Applied AI:** evaluating model answers and prompt engineering
 
 ### 🌍 Background
 
