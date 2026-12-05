@@ -39,6 +39,8 @@ All three are free and open source, with no account, no ads and no internet perm
 
 One place for a student's whole week. Cohort Hub brings **Moodle**, the **class calendar**, the **student portal** and **Gmail** together, so deadlines, timetable changes and messages for my group, PSe-6 at Kauno Kolegija, are on one screen instead of four. It's my Software Systems Engineering project, built from requirements to a working, secure web app.
 
+There are also **free, open source Cohort Hub apps written in Java**: a desktop app for Mac and Windows and an Android app, built and released automatically with GitHub Actions. [Download them](https://cohorthub.rachitmudaliar.dev/download) or read the [source](https://github.com/rachitratnammudaliar/cohort-hub-app).
+
 ### 📸 As seen in
 
 Featured in **[Kauno Kolegija's library campaign](https://www.instagram.com/p/DeyyslujT05/?img_index=5)** on the college's official Instagram, October 2026.
