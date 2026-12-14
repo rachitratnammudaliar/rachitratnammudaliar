@@ -28,8 +28,8 @@ Open to part-time, remote work, freelance projects and internships. Scope, price
 | App | What it does | Built with |
 |---|---|---|
 | **[Duedial](https://rachitratnammudaliar.github.io/Duedial/)** | Subscription and bill tracker: every next payment, reminders before you're charged, your monthly bill | Kotlin, Jetpack Compose, SwiftUI |
-| **[Kitchtally](https://rachitratnammudaliar.github.io/Kitchtally/)** | Pantry and grocery tracker: % left, meals left, a shopping list grouped by shop | Kotlin, Room, SwiftUI |
-| **[Target](https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/)** | Habit and goal tracker: daily targets, streaks, heatmaps, and Samsung Health ticking fitness targets | Kotlin, Health Connect, Swift Charts |
+| **[Kitchtally](https://rachitratnammudaliar.github.io/Kitchtally/)** | Pantry and grocery tracker: % left, meals left, a shopping list grouped by shop, weekly spending, colour themes | Kotlin, Room, SwiftUI |
+| **[Target](https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/)** | Habit and goal tracker: a Focus home for the day, streaks, heatmaps, study scores, and Samsung Health ticking fitness targets | Kotlin, Health Connect, Swift Charts |
 
 All three are free and open source, with no account, no ads and no internet permission. Android builds come first; iPhone builds are also on each repository's Releases page and are installed by sideloading. Every change is tested automatically and released with GitHub Actions.
 
