@@ -43,7 +43,6 @@ There are also **free, open source Cohort Hub apps written in Java**: a desktop 
 
 ### 📸 As seen in
 
-Featured in **[Kauno Kolegija's library campaign](https://www.instagram.com/p/DeyyslujT05/?img_index=5)** on the college's official Instagram, October 2026.
 
 ### 🎓 Education
 
