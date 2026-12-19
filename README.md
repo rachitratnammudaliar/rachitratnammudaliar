@@ -37,7 +37,7 @@ All three are free and open source, with no account, no ads and no internet perm
 
 **PSe-6 Academic Information Integration and Cohort Hub** · Live web app, hosted on my own server · University project · [cohorthub.rachitmudaliar.dev](https://cohorthub.rachitmudaliar.dev)
 
-One place for a student's whole week. Cohort Hub brings **Moodle**, the **class calendar**, the **student portal** and **Gmail** together, so deadlines, timetable changes and messages for my group, PSe-6 at Kauno Kolegija, are on one screen instead of four. It's my Software Systems Engineering project, built from requirements to a working, secure web app.
+**Live and in daily use** by my class group, PSe-6 at Kauno Kolegija. Open it on a phone and it shows the next lesson with its room, what is later today, this week, and what is due soon. As class representative I post room changes, cancelled lessons, deadlines and announcements, and everyone sees them at once. Secure sign-in with admin-approved accounts, an audit log and nightly backups. It's my Software Systems Engineering project, built from requirements to a working web app; Moodle and calendar import is planned next.
 
 There are also **free, open source Cohort Hub apps written in Java**: a desktop app for Mac and Windows and an Android app, built and released automatically with GitHub Actions. [Download them](https://cohorthub.rachitmudaliar.dev/download) or read the [source](https://github.com/rachitratnammudaliar/cohort-hub-app).
 
