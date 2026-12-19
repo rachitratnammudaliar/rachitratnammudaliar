@@ -29,7 +29,7 @@ Open to part-time, remote work, freelance projects and internships. Scope, price
 |---|---|---|
 | **[Duedial](https://rachitratnammudaliar.github.io/Duedial/)** | Subscription and bill tracker: every next payment, reminders before you're charged, your monthly bill | Kotlin, Jetpack Compose, SwiftUI |
 | **[Kitchtally](https://rachitratnammudaliar.github.io/Kitchtally/)** | Pantry and grocery tracker: % left, meals left, a shopping list grouped by shop, weekly spending, colour themes | Kotlin, Room, SwiftUI |
-| **[Target](https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/)** | Habit and goal tracker: a Focus home for the day, streaks, heatmaps, study scores, and Samsung Health ticking fitness targets | Kotlin, Health Connect, Swift Charts |
+| **[Target](https://rachitratnammudaliar.github.io/Target-Habit-Goal-Tracker/)** | Habit and goal tracker: a Focus home and routine widget for the day, rest days and exam focus, streaks, heatmaps, study scores, and Samsung Health ticking fitness targets | Kotlin, Health Connect, Swift Charts |
 
 All three are free and open source, with no account, no ads and no internet permission. Android builds come first; iPhone builds are also on each repository's Releases page and are installed by sideloading. Every change is tested automatically and released with GitHub Actions.
 
@@ -41,8 +41,11 @@ One place for a student's whole week. Cohort Hub brings **Moodle**, the **class 
 
 There are also **free, open source Cohort Hub apps written in Java**: a desktop app for Mac and Windows and an Android app, built and released automatically with GitHub Actions. [Download them](https://cohorthub.rachitmudaliar.dev/download) or read the [source](https://github.com/rachitratnammudaliar/cohort-hub-app).
 
-### 📸 As seen in
+### 🛒 Keynova
 
+**Full-stack marketplace for digital game keys** · Live demo · [keynova-one.vercel.app](https://keynova-one.vercel.app) · [Source](https://github.com/rachitratnammudaliar/eneba-marketplace)
+
+Search that forgives typos and short names (`witchr` finds The Witcher 3, `bg3` finds Baldur's Gate 3), filters kept in the URL, one page comparing several sellers by price and stock, and a test checkout that delivers an encrypted key with activation steps. React and TypeScript on Vercel, a PHP 8.3 API in Docker on Render, and PostgreSQL on Neon, with rate limits, CSRF protection and end-to-end API tests.
 
 ### 🎓 Education
 
@@ -53,7 +56,7 @@ Coursework: Algorithms and Data Structures (C#), Programming (Java), Data Manage
 
 ### 🛠️ Skills
 
-- **Web and hosting:** HTML, CSS, JavaScript, secure static sites, GitHub Pages, domains and DNS, Cloudflare, Oracle Cloud server setup
+- **Web and hosting:** HTML, CSS, JavaScript, TypeScript, React, PHP, PostgreSQL, secure static sites, GitHub Pages, domains and DNS, Cloudflare, Oracle Cloud server setup, Vercel, Render and Neon
 - **Apps:** Android (Kotlin, Jetpack Compose, Room, Health Connect, home screen widgets), iOS (Swift, SwiftUI, Swift Charts)
 - **Testing and security:** manual and exploratory testing, bug reports with steps to reproduce, basic security review
 - **AI work:** model output evaluation, prompt writing and refinement
